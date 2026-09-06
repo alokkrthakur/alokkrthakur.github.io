@@ -6,6 +6,7 @@ permalink: /teaching/2023-airpollution
 venue: "IIT Gandhinagar, Civil Engineering"
 date: 2023-08-01
 location: "IIT Gandhinagar"
+layout: academic
 ---
 
 Assisted Prof. Sameer Patel in assignment formulation and grading.

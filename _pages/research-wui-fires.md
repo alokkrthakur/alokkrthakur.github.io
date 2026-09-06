@@ -1,30 +1,20 @@
 ---
+layout: academic
+title: "Wildland–urban interface fires"
 permalink: /research/wui-fires/
-title: "Wildland–Urban Interface Fires"
-author_profile: true
 ---
 
-# Wildland–Urban Interface Fires
+Wildland–urban interface fires burn both vegetation and built structures. My current research examines how these different fuel sources contribute to particulate emissions and smoke exposure.
 
-Wildland–urban interface (WUI) fires can involve the combustion of both vegetation and built structures. My current research focuses on understanding how structural materials contribute to particulate emissions during these events.
+## From emissions to exposure
 
-## Key Questions
+I use receptor-based atmospheric transport modeling to connect spatially resolved emissions with air-quality observations. This work links laboratory understanding of fuels and emissions with the source regions contributing to individual smoke episodes.
 
-- How do structural materials change PM₂.₅ emissions compared with biomass fuels?
-- How does combustion condition affect aerosol composition?
-- Which chemical species can help identify structural-material sources?
-- How can laboratory emission factors be translated to real WUI fire events?
+## Research questions
 
-## Current Work
+- How do structural materials change particulate emissions compared with biomass fuels?
+- Which chemical species help distinguish structural-material emissions?
+- How can laboratory measurements inform emission estimates for actual WUI fires?
+- How do differences among emission inventories affect predicted smoke exposure?
 
-Use this section to describe the BHASMA campaign, experimental design, fuels, scales, instrumentation, chemical measurements, and major findings.
-
-## Selected Results
-
-Add figures, graphical abstracts, interactive plots, or key quantitative findings here.
-
-## Publications & Data
-
-Add links to relevant publications, datasets, supplementary information, and code.
-
-[Back to Research](/research/)
+[Structural-material combustion](/research/structural-materials/) · [Research overview](/research/)

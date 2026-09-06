@@ -1,34 +1,20 @@
 ---
+layout: academic
+title: "Structural-material combustion"
 permalink: /research/structural-materials/
-title: "Structural Materials"
-author_profile: true
 ---
 
-# Structural Materials
-
-Residential buildings contain a complex mixture of wood products, plastics, insulation, textiles, finishes, and other materials. Their combustion can produce substantially different aerosol emissions from those of untreated biomass.
-
-## Research Focus
-
-- PM₂.₅ emission factors from structural materials
-- Elemental and organic aerosol composition
-- Flaming and pyrolysis conditions
-- Material-specific source profiles
-- Mixed-fuel structural assemblies
-- Scaling laboratory measurements toward realistic fire conditions
+Buildings contain wood products, plastics, insulation, textiles, and other materials with different chemical compositions. Understanding their combustion emissions is essential for interpreting smoke from wildland–urban interface fires.
 
 ## BHASMA
 
-**Burning Homes And Structural Materials (BHASMA)** investigates emissions from representative residential structural materials across experimental scales.
+Burning Homes And Structural Materials (BHASMA) investigates emissions from representative residential structural materials. My work examines particulate composition and emission factors, with the goal of distinguishing structural-fuel emissions from biomass combustion.
 
-Add the project description, experimental photographs, graphical abstract, major findings, and links to publications here.
+## Areas of investigation
 
-## Materials
+- PM₂.₅ emission factors and chemical source profiles
+- Carbonaceous aerosol, metals, ions, and sugars
+- The influence of fuel composition and combustion conditions
+- Using laboratory emissions to inform WUI fire assessments
 
-Use this section to add individual material categories such as lumber, engineered wood, insulation, textiles, plastics, roofing materials, flooring, cement-fiber products, and mixed assemblies.
-
-## Publications & Data
-
-Add links to manuscripts, datasets, code, and supplementary information.
-
-[Back to Research](/research/)
+[WUI fires and exposure](/research/wui-fires/) · [Research overview](/research/)

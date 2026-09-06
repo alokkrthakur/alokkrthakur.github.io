@@ -1,58 +1,35 @@
 ---
-layout: archive
-title: "CV"
+layout: academic
+title: "Curriculum vitae"
 permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+Alok Kumar Thakur, Ph.D. · Postdoctoral Fellow, Colorado State University
 
-Education
-======
-* Ph.D in Measurement, modeling, and mitigation of air pollutants in urban built environment, IIT Gandhinagar, Nov 2025 (expected)
-* M.Tech. in Green materials as filler for permeable reactive barrier, IIT Gandhinagar, 2020
-* B.Tech. in Mechanical Engineering, Uttarakhand Technical University, 2016
+## Current appointment
 
-Work experience
-======
-* Jan-April 2023: 
-  * Anant National University
-  * Duties includes: Teaching Air Quality in Built Environment to Undegraduates
+**Postdoctoral Fellow**, Department of Mechanical Engineering, Colorado State University, Fort Collins, USA.
 
-* July-Dec 2020: Junior research fellow
-  * IIT Gandhinagar - GBRC (Gujarat Biotechnology Research Center)
-  * Duties included: Detection of SARS-COV-2 RNA in wastewater
+## Education
 
-* 2016-2018: Subject Matter Expert
-  * Acadecraft Pvt. Ltd.
-  * Duties included: Solving engineering questions, drafting numerical solutions
-  
-Skills
-======
-* Working with Arduino, ESP, NodeMCU, PM and Gas sensors
-* Physics-informed deep learning
-* Computational Fluid Dynamics using OpenFOAM
+| Degree | Institution | Years |
+| --- | --- | --- |
+| Ph.D., PMRF Scholar | IIT Gandhinagar | 2021–2026 |
+| M.Tech. | IIT Gandhinagar | 2018–2020 |
+| B.Tech. | Uttarakhand Technical University | 2012–2016 |
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Technical expertise
+
+**Modeling:** OpenFOAM, Ansys Fluent, CONTAM, STILT, GEOS-Chem, WRF, physics-informed deep learning.
+
+**Programming and analysis:** Python, C, C++, MATLAB, TensorFlow, PyTorch, NumPy, Pandas, Matplotlib, ArcGIS, ENVI.
+
+**Sensors:** ESP32, ESP8266, Arduino, Raspberry Pi, particulate and gas sensors, online and offline data logging.
+
+**Instrumentation:** TSI SMPS 3938, APS 3321, DustTrak 8533, CPC 3007, and EC–OC analysis.
+
+**Chemical characterization:** oxidative-potential assays including DTT, GSH, and OH-SLF.
+
+## Academic record
+
+[Publications](/publications/) · [Research projects](/projects/) · [Teaching and mentoring](/teaching/) · [Talks](/talks/) · [Honors](/honors/)

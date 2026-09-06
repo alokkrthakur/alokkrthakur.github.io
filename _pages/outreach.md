@@ -1,29 +1,19 @@
 ---
+layout: academic
+title: "Outreach & service"
 permalink: /outreach/
-title: "Outreach"
-author_profile: true
 ---
 
-# Outreach & Service
+## STEM education
 
-I believe research becomes more meaningful when it is communicated beyond academic publications and shared with students, educators, industry professionals, and the broader community.
+I taught at a rural primary government school in Gujarat for approximately 2.5 years, helping introduce children to STEM subjects.
 
-## Science Outreach
+## Student mentoring
 
-Add your aerosol-instrument demonstrations, air-quality demonstrations, school and college activities, and other public-engagement activities here.
+At IIT Gandhinagar, I mentored five interns over three years on IoT-enabled air-quality monitors and low-cost particulate sensor development and calibration.
 
 ## Sustainability
 
-Add activities related to sustainability, green buildings, net-zero initiatives, environmental education, and community engagement.
+As a teaching assistant with IIT Gandhinagar’s Center for Sustainable Development (January–April 2025), I contributed to an institute Net Zero policy document, provided project feedback, and compiled information for national environmental rankings.
 
-## Mentoring
-
-Add mentoring activities, student supervision, workshops, and training activities.
-
-## Professional Service
-
-Add journal reviewing, conference organization, symposium organization, professional memberships, and other academic service.
-
-## Patents & Innovation
-
-Add patents, technology-development activities, software, devices, or other translational work.
+[Teaching and mentoring](/teaching/) · [Research projects](/projects/)

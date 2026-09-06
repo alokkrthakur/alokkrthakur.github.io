@@ -6,6 +6,7 @@ permalink: /teaching/2022-microwave
 venue: "IIT Gandhinagar, Earth Sciences"
 date: 2022-01-01
 location: "IIT Gandhinagar"
+layout: academic
 ---
 
 Assisted Prof. P C Pandey in assignment formulation and grading.

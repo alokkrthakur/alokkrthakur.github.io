@@ -1,29 +1,31 @@
 ---
+layout: academic
+title: "Indoor air quality"
 permalink: /research/indoor-air-quality/
-title: "Indoor Air Quality"
-author_profile: true
 ---
 
-# Indoor Air Quality
+My indoor air-quality research combines experiments, low-cost sensors, and modeling to understand how particles move through buildings and how exposure can be reduced.
 
-My earlier research focused on understanding particulate pollution in buildings, including measurement, source characterization, transport, exposure, and mitigation.
+## Multizonal transport and exposure
 
-## Research Themes
+I developed and deployed air-quality monitors to characterize spatial and temporal particulate concentrations in a residential apartment, including source events, transport between rooms, and mitigation strategies.
 
-- Indoor particle dynamics
-- Low-cost air-quality sensing
-- Source identification
-- Spatial and temporal variability
-- Ultrafine and sub-micron particles
-- Exposure and mitigation
-- Physics-informed modeling of indoor pollutants
+![Multizonal residential air-quality measurements](/images/charac.jpg)
 
-## Selected Work
+[Read the study](https://doi.org/10.1039/D4EA00080C)
 
-Use this page to add your studies on low-cost PM sensors, IoT monitoring, multizonal buildings, physics-informed deep learning, CFD, and mitigation strategies.
+## Physics-informed concentration prediction
 
-## Publications
+This work uses conventional and physics-informed deep learning to predict spatiotemporal concentrations in a multizonal residential apartment from limited measurements.
 
-Add selected publications with figures and links, then connect the complete list through the Publications page.
+![Physics-informed modeling graphical abstract](/images/GA.jpg)
 
-[Back to Research](/research/)
+[Read the study](https://doi.org/10.1021/acsestair.5c00190)
+
+## CFD of indoor particle transport
+
+Using OpenFOAM, I developed an Eulerian–Lagrangian solver to study particle transport and penetration into a residential apartment.
+
+![Computational fluid dynamics of the built environment](/images/cfd.jpg)
+
+[Full publication list](/publications/) · [Research overview](/research/)

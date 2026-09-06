@@ -1,28 +1,23 @@
 ---
-permalink: /contact/
+layout: academic
 title: "Contact"
-author_profile: true
+permalink: /contact/
 ---
 
-# Contact
+I welcome research collaborations and scientific conversations about aerosol science, air quality, WUI fires, structural-material emissions, and environmental modeling.
 
-I welcome conversations about research collaborations, student mentoring, scientific discussions, conferences, and opportunities related to aerosol science, air quality, WUI fires, structural-material emissions, and environmental modeling.
+## Get in touch
 
-## Email
+[alok.thakur@colostate.edu](mailto:alok.thakur@colostate.edu)
 
-**Email:** Add your preferred professional email here.
+Department of Mechanical Engineering<br>
+Colorado State University<br>
+Fort Collins, Colorado, USA
 
-## Academic Profiles
+## Academic profiles
 
 - [Google Scholar](https://scholar.google.com/citations?user=zkAY4UUAAAAJ)
 - [ORCID](https://orcid.org/0000-0001-7953-2218)
 - [LinkedIn](https://www.linkedin.com/in/alok-kumar-thakur-a1081bb0/)
 - [GitHub](https://github.com/alokkrthakur)
-
-## Location
-
-Department of Mechanical Engineering  
-Colorado State University  
-Fort Collins, Colorado, USA
-
-For collaboration or research inquiries, email is the best way to reach me.
+- [Curriculum vitae](/cv/)

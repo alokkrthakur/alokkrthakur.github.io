@@ -1,28 +1,23 @@
 ---
+layout: academic
+title: "Aerosol science & sensing"
 permalink: /research/aerosol-science/
-title: "Aerosol Science"
-author_profile: true
 ---
 
-# Aerosol Science
+My aerosol research brings together particle measurements, sensor development, chemical characterization, and exposure assessment.
 
-My broader research interests in aerosol science include particle measurement, chemical characterization, source identification, exposure, and the environmental and health implications of particulate matter.
+## Low-cost particle sensors
 
-## Research Themes
+I investigate how aerosol size distributions and light-scattering behavior influence low-cost particulate sensor measurements. Work with cooking aerosols in a test house examined size-resolved scattering intensity and sensor response.
 
-- Aerosol measurement and instrumentation
-- PM₂.₅ and ultrafine particles
-- Chemical composition of particulate matter
-- Source profiles and emission factors
-- Aerosol exposure and toxicity
-- Atmospheric and indoor aerosol processes
+![Size-resolved scattering and low-cost PM sensors](/images/Scattering.jpg)
 
-## Approaches
+[Read the study](https://doi.org/10.1080/02786826.2024.2342722)
 
-Add descriptions of the instruments, laboratory methods, field measurements, chemical analyses, modeling approaches, and data-analysis techniques used in your research.
+## Measurement and mitigation
 
-## Selected Publications
+My experience includes SMPS, APS, CPC, DustTrak, and EC–OC instrumentation, together with chemical oxidative-potential assays. Sensor-development projects use ESP32, ESP8266, Arduino, and other hardware for online and offline monitoring.
 
-Add your key aerosol-science publications here with figures, short summaries, and links.
+I also investigate technologies for reducing particulate emissions near indoor combustion sources, including a passive near-source enclosure and a smart mobile portable air cleaner.
 
-[Back to Research](/research/)
+[Publications](/publications/) · [Research projects](/projects/)

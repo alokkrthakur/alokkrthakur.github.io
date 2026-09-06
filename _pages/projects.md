@@ -1,45 +1,77 @@
 ---
+layout: academic
+title: "Research projects"
 permalink: /projects/
-title: "Projects"
-author_profile: true
 ---
 
-# Projects
+Projects spanning sensor development, indoor exposure, computational fluid dynamics, and environmental engineering.
 
-A collection of current and previous research projects. Each project can later be expanded with a project image, description, collaborators, funding, publications, datasets, and code.
+## Development of Indigenous Particulate Matter Sensors
 
-## 🔥 BHASMA — Burning Homes And Structural Materials
+Jan 2023 – July 2025
 
-**Focus:** WUI fire emissions and structural-material combustion
+Dr. Sameer Patel | IIT Gandhinagar
 
-Add project description, collaborators, facilities, experimental scales, major findings, publications, and data/code links.
+Integrated basic working mechanism by compiling individual components of laser scattering principles for a common particulate matter sensor.
 
----
+Mentored five interns over three years related to the development of an indigenous PM IoT monitor.
 
-## 🌫️ Indoor Air Quality & Low-Cost Sensing
+## Eulerian-Lagrangian Analysis of Fluid Flow Using OpenFOAM
 
-**Focus:** Indoor particulate matter, sensing, source characterization, and mitigation
+Aug 2023 – Dec 2023
 
-Add project description, study sites, instrumentation, findings, and publications.
+Dr. Sushobhan Sen | IIT Gandhinagar
 
----
+Developed an OpenFOAM solver to simulate Eulerian-Lagrangian flow of particles inside a residential apartment.
 
-## 🤖 Physics-Informed Air Quality Modeling
+Executed particle penetration from outdoor sources into built environment and measured multi-zone exposure concentrations.
 
-**Focus:** Combining physical understanding, measurements, CFD, and machine learning
+## Evaluation of the Efficacy of Smog Tower Using Ansys Fluent
 
-Add project description, model architecture, datasets, results, code, and publications.
+Jan 2023 – Apr 2023
 
----
+Dr. Sameer Patel | IIT Gandhinagar
 
-## 🧪 Aerosol Measurement & Characterization
+Created geometries in DesignModeler and SpaceClaim; resolved meshing and solver challenges before transitioning to OpenFOAM.
 
-**Focus:** Aerosol instrumentation, chemical composition, and source profiles
+## Design, Development, and Performance Assessment of Low-Cost AQMs
 
-Add project description, experimental methods, instrumentation, and outputs.
+Mar 2022 – Dec 2022
 
----
+Dr. Sameer Patel | IIT Gandhinagar
 
-## Previous Projects
+Developed an in-house low-cost AQM assembly measuring real-time PM, temperature, and humidity with offline/online data storage.
 
-Add earlier projects from your Ph.D., M.Tech., collaborations, and other research appointments.
+Mentored an intern for 2 months on an IoT-based AQM module.
+
+## Toxic Gas Detection System in Sewers
+
+May 2022 – July 2022
+
+Dr. Sameer Patel | IIT Gandhinagar
+
+Investigated H2S and O2 sensors; designed LED/buzzer alert systems for sewer/septic tank toxic gas detection with GPS and offline logging.
+
+## Current Status and Knowledge Gaps in Indoor Air Pollution in India
+
+May 2021 – July 2021
+
+Dr. Sameer Patel | IIT Gandhinagar
+
+Analyzed IAQ in Indian urban built environments, indoor chemistry, and sustainable building ratings (noting ~10% average IAQ credit).
+
+## Arsenic Removal by Biochars / Sand
+
+Dec 2018 – June 2019
+
+Dr. Manish Kumar | IIT Gandhinagar
+
+Formulated experimental setups and evaluated Rice Straw Biochar for Arsenic removal under varying dosages and surface morphologies.
+
+## Pipe Inspection Robot (PIR)
+
+Aug 2015 – May 2016
+
+Dr. Sachin Gupta | Uttarakhand Technical University
+
+Head of group for PIR development for high-rise buildings and water pipes; maintained cost-effectiveness at Rs 10,000 (Score: 270/300).

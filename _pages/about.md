@@ -1,31 +1,19 @@
 ---
-permalink: /about/
+layout: academic
 title: "About"
-author_profile: true
+permalink: /about/
 ---
 
-# About Me
+I am Alok Kumar Thakur, a postdoctoral fellow in the Department of Mechanical Engineering at Colorado State University. My research connects aerosol measurements, computational modeling, and engineering approaches to reducing particulate exposure.
 
-I am a researcher working at the intersection of **aerosol science, air quality, environmental measurements, computational modeling, and emerging data-driven methods**.
+My current work focuses on wildland–urban interface fire emissions and structural-material combustion. My doctoral research at IIT Gandhinagar addressed the measurement, modeling, and mitigation of air pollution in urban built environments, supported by the Prime Minister’s Research Fellowship.
 
-I am currently a **Postdoctoral Researcher at Colorado State University**, where my research focuses on particulate emissions from wildland–urban interface fires and the combustion of structural materials.
+![Working in the laboratory](/images/PXL_20250410_145612356.jpg)
 
-## Research Background
+## Research approach
 
-My research experience spans:
+I combine laboratory measurements and environmental observations with computational fluid dynamics, atmospheric transport modeling, and physics-informed learning. I have developed low-cost IoT air-quality monitors and worked with aerosol instrumentation and chemical oxidative-potential assays.
 
-- Wildland–urban interface fire emissions
-- Structural-material combustion and PM₂.₅ characterization
-- Indoor air quality and aerosol exposure
-- Low-cost air-quality sensing
-- Aerosol measurement and chemical characterization
-- Computational fluid dynamics using OpenFOAM
-- Physics-informed machine learning
+My earlier environmental engineering work included groundwater remediation and wastewater surveillance. Across these topics, my interest is in connecting sound measurements with practical environmental solutions.
 
-## Research Philosophy
-
-My goal is to connect laboratory measurements, field observations, computational models, and data-driven approaches to better understand air-pollution sources and their impacts on the built and natural environment.
-
-## Outside Research
-
-Use this section to add information about mentoring, outreach, professional service, sustainability activities, hobbies, or other aspects of your academic journey that you would like visitors to know.
+[Explore my research](/research/) · [View my CV](/cv/) · [Get in touch](/contact/)

@@ -1,39 +1,31 @@
 ---
-permalink: /research/
+layout: academic
 title: "Research"
-author_profile: true
+permalink: /research/
 ---
 
-# Research
+My research connects experiments, computational modeling, and practical technology development to understand particulate emissions, transport, and exposure.
 
-My research combines **experimental measurements, aerosol science, computational modeling, atmospheric modeling, and machine learning** to understand air pollution across indoor and outdoor environments.
+## Fire emissions and atmospheric exposure
 
-## Research Areas
+[Wildland–urban interface fires](/research/wui-fires/) — connecting emission sources with receptor-specific air-quality impacts.
 
-### 🌫️ Indoor Air Quality
+[Structural-material combustion](/research/structural-materials/) — characterizing particulate emissions and chemical signatures from fuels found in buildings.
 
-Investigating indoor particle dynamics, source contributions, exposure, sensing, transport, and mitigation strategies.
+## Indoor environments and particle sensing
 
-### 🧪 Aerosol Science
+[Indoor air quality](/research/indoor-air-quality/) — multizonal particle transport, exposure, mitigation, and physics-informed prediction.
 
-Aerosol measurement, chemical characterization, source identification, and atmospheric implications across laboratory, indoor, and outdoor environments.
+[Aerosol science and sensing](/research/aerosol-science/) — low-cost sensors, size-resolved scattering, instrumentation, and chemical characterization.
 
-### 🌎 Atmospheric Modeling
+![Measurement, modeling, and mitigation research overview](/images/combined.jpg)
 
-Using atmospheric and transport modeling approaches to understand pollutant dispersion, transformation, source impacts, and air-quality patterns.
+## Methods
 
-### 🤖 Machine Learning
+**Measure:** laboratory and environmental observations, aerosol instrumentation, chemical characterization, IoT sensing.
 
-Applying machine learning and physics-informed data-driven approaches to prediction, source characterization, and understanding complex air-quality processes.
+**Model:** OpenFOAM, atmospheric transport, multizonal models, physics-informed deep learning.
 
-### 💨 Computational Fluid Dynamics (CFD)
+**Mitigate:** near-source emission controls and air-cleaning technologies.
 
-Using computational fluid dynamics, including OpenFOAM, to study airflow, pollutant transport, and particle dynamics in built and environmental systems.
-
-## Methods & Tools
-
-**Experimental:** aerosol instrumentation · PM₂.₅ measurements · chemical analysis · chamber studies · sensor development
-
-**Modeling:** computational fluid dynamics · OpenFOAM · atmospheric and transport modeling · emission inventories
-
-**Data science:** machine learning · physics-informed learning · statistical analysis · visualization
+[Research projects](/projects/) · [Publications](/publications/)
