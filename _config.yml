@@ -4,7 +4,7 @@ site_theme               : "default"
 title                    : "Alok Kumar Thakur, Ph.D."
 title_separator          : "-"
 name                     : &name "Alok Kumar Thakur"
-description              : &description "Postdoctoral Researcher | Aerosol Science | Wildland–Urban Interface Fires | Indoor Air Quality"
+description              : &description "Alok Kumar Thakur, Ph.D., is a postdoctoral aerosol scientist at Colorado State University researching wildfire and WUI fire emissions, indoor air quality, particle exposure, sensing, and mitigation."
 url                      : https://alokkrthakur.github.io
 baseurl                  : ""
 repository               : "alokkrthakur/alokkrthakur.github.io"
@@ -79,8 +79,8 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :
-og_description           :
+og_image                 : "/images/PXL_20250410_145612356.jpg"
+og_description           : "Aerosol scientist at Colorado State University studying fire emissions, indoor air quality, particle exposure, sensing, and cleaner-air solutions."
 social:
   type                   : "Person"
   name                   : "Alok Kumar Thakur"
