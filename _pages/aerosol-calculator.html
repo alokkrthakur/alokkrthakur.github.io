@@ -1,0 +1,238 @@
+---
+layout: academic
+title: "Aerosol Calculations"
+permalink: /aerosol-calculations/
+page_class: aerosol-calculator-page
+excerpt: "Interactive aerosol-science calculators for slip correction, settling, diffusion, inertia, aerodynamic diameter, particle mass, and lognormal distributions."
+---
+
+<section class="calc-intro">
+  <div>
+    <p class="calc-kicker">INTERACTIVE REFERENCE</p>
+    <h2>From particle diameter<br>to transport behavior.</h2>
+  </div>
+  <div>
+    <p>Enter your values, choose the units, and see the result with the governing equation and assumptions. The initial collection follows standard aerosol mechanics formulations used in <em>Aerosol Technology</em> by Hinds and Zhu.</p>
+    <p class="calc-note"><strong>Calculation convention:</strong> inputs are converted to SI internally. Default air conditions are 20 °C and 1 atm. Results are intended for teaching and research checks.</p>
+  </div>
+</section>
+
+<nav class="calc-section-nav" aria-label="Aerosol calculation sections">
+  <a href="#gas-slip"><span>01</span> Gas &amp; slip</a>
+  <a href="#mechanics"><span>02</span> Particle mechanics</a>
+  <a href="#diffusion"><span>03</span> Diffusion</a>
+  <a href="#size-mass"><span>04</span> Size &amp; mass</a>
+</nav>
+
+<div class="calc-workspace">
+  <aside class="calc-index" aria-label="Calculator index">
+    <p>CALCULATORS</p>
+    <a href="#mean-free-path">Mean free path</a>
+    <a href="#cunningham">Cunningham factor</a>
+    <a href="#settling">Settling velocity</a>
+    <a href="#inertia">Relaxation &amp; Stokes</a>
+    <a href="#brownian">Brownian diffusion</a>
+    <a href="#aerodynamic">Aerodynamic diameter</a>
+    <a href="#sphere">Particle mass &amp; area</a>
+    <a href="#lognormal">Lognormal distribution</a>
+  </aside>
+
+  <div class="calc-sections">
+    <section class="calc-category" id="gas-slip">
+      <header class="calc-category-heading">
+        <div><span>01</span><h2>Gas properties &amp; slip</h2></div>
+        <p>Noncontinuum behavior becomes important when particle size approaches the mean free path of the gas.</p>
+      </header>
+
+      <article class="calculator-card" id="mean-free-path" data-calculator="mfp">
+        <div class="calculator-about">
+          <span class="calc-label">AIR PROPERTY</span>
+          <h3>Mean free path of air</h3>
+          <p>Calculates dynamic viscosity using Sutherland's relation and molecular mean free path from temperature and absolute pressure.</p>
+          <div class="equation" aria-label="Mean free path equation">λ = (μ / P) [πRT / (2M)]<sup>½</sup></div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Temperature <span class="input-with-unit"><input name="temperature" type="number" value="20" step="any" required><select name="temperatureUnit" aria-label="Temperature unit"><option value="C">°C</option><option value="K">K</option></select></span></label>
+            <label>Absolute pressure <span class="input-with-unit"><input name="pressure" type="number" value="101.325" min="0" step="any" required><select name="pressureUnit" aria-label="Pressure unit"><option value="kPa">kPa</option><option value="Pa">Pa</option><option value="atm">atm</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Mean free path</span><strong>—</strong><small>Enter values and calculate.</small></div>
+        </form>
+      </article>
+
+      <article class="calculator-card" id="cunningham" data-calculator="cc">
+        <div class="calculator-about">
+          <span class="calc-label">SLIP CORRECTION</span>
+          <h3>Cunningham correction factor, C<sub>c</sub></h3>
+          <p>Corrects Stokes drag when the gas no longer behaves as a continuum at the particle surface.</p>
+          <div class="equation">C<sub>c</sub> = 1 + (2λ/d<sub>p</sub>)[1.257 + 0.4e<sup>−1.1d<sub>p</sub>/(2λ)</sup>]</div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Particle diameter, d<sub>p</sub> <span class="input-with-unit"><input name="diameter" type="number" value="100" min="0" step="any" required><select name="diameterUnit" aria-label="Diameter unit"><option value="nm">nm</option><option value="um">µm</option><option value="mm">mm</option></select></span></label>
+            <label>Mean free path, λ <span class="input-with-unit"><input name="lambda" type="number" value="66" min="0" step="any" required><select name="lambdaUnit" aria-label="Mean free path unit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Cunningham factor</span><strong>—</strong><small>Dimensionless; also reports particle Knudsen number.</small></div>
+        </form>
+      </article>
+    </section>
+
+    <section class="calc-category" id="mechanics">
+      <header class="calc-category-heading">
+        <div><span>02</span><h2>Particle mechanics</h2></div>
+        <p>Estimate gravitational settling and the ability of a particle to follow a changing gas streamline.</p>
+      </header>
+
+      <article class="calculator-card" id="settling" data-calculator="settling">
+        <div class="calculator-about">
+          <span class="calc-label">GRAVITATIONAL TRANSPORT</span>
+          <h3>Stokes settling velocity</h3>
+          <p>For a spherical particle settling in still air. The result includes slip correction and reports Reynolds number to check the Stokes regime.</p>
+          <div class="equation">v<sub>t</sub> = [(ρ<sub>p</sub> − ρ<sub>air</sub>)gd<sub>p</sub><sup>2</sup>C<sub>c</sub>] / (18μ)</div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Particle diameter <span class="input-with-unit"><input name="diameter" type="number" value="1" min="0" step="any" required><select name="diameterUnit"><option value="um">µm</option><option value="nm">nm</option><option value="mm">mm</option></select></span></label>
+            <label>Particle density <span class="input-with-unit"><input name="density" type="number" value="1000" min="0" step="any" required><select name="densityUnit"><option value="kgm3">kg/m³</option><option value="gcm3">g/cm³</option></select></span></label>
+            <label>Air viscosity, μ <span class="input-with-unit"><input name="viscosity" type="number" value="1.81e-5" min="0" step="any" required><select name="viscosityUnit"><option value="Pas">Pa·s</option><option value="uPas">µPa·s</option></select></span></label>
+            <label>Mean free path, λ <span class="input-with-unit"><input name="lambda" type="number" value="66" min="0" step="any" required><select name="lambdaUnit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Terminal settling velocity</span><strong>—</strong><small>Stokes-law result for a sphere.</small></div>
+        </form>
+      </article>
+
+      <article class="calculator-card" id="inertia" data-calculator="inertia">
+        <div class="calculator-about">
+          <span class="calc-label">PARTICLE INERTIA</span>
+          <h3>Relaxation time, stopping distance &amp; Stokes number</h3>
+          <p>Quantifies how rapidly a particle adjusts to gas velocity and whether it follows a streamline around a characteristic dimension.</p>
+          <div class="equation">τ = ρ<sub>p</sub>d<sub>p</sub><sup>2</sup>C<sub>c</sub>/(18μ) &nbsp;·&nbsp; Stk = τU/L</div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Particle diameter <span class="input-with-unit"><input name="diameter" type="number" value="2.5" min="0" step="any" required><select name="diameterUnit"><option value="um">µm</option><option value="nm">nm</option><option value="mm">mm</option></select></span></label>
+            <label>Particle density <span class="input-with-unit"><input name="density" type="number" value="1000" min="0" step="any" required><select name="densityUnit"><option value="kgm3">kg/m³</option><option value="gcm3">g/cm³</option></select></span></label>
+            <label>Gas velocity, U <span class="input-with-unit"><input name="velocity" type="number" value="1" min="0" step="any" required><select name="velocityUnit"><option value="ms">m/s</option><option value="cms">cm/s</option></select></span></label>
+            <label>Characteristic length, L <span class="input-with-unit"><input name="length" type="number" value="1" min="0" step="any" required><select name="lengthUnit"><option value="cm">cm</option><option value="mm">mm</option><option value="m">m</option></select></span></label>
+            <label>Air viscosity, μ <span class="input-with-unit"><input name="viscosity" type="number" value="1.81e-5" min="0" step="any" required><select name="viscosityUnit"><option value="Pas">Pa·s</option><option value="uPas">µPa·s</option></select></span></label>
+            <label>Mean free path, λ <span class="input-with-unit"><input name="lambda" type="number" value="66" min="0" step="any" required><select name="lambdaUnit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Particle relaxation time</span><strong>—</strong><small>Also reports stopping distance and Stokes number.</small></div>
+        </form>
+      </article>
+    </section>
+
+    <section class="calc-category" id="diffusion">
+      <header class="calc-category-heading">
+        <div><span>03</span><h2>Brownian diffusion</h2></div>
+        <p>Thermal molecular collisions increasingly control the motion of ultrafine particles.</p>
+      </header>
+
+      <article class="calculator-card" id="brownian" data-calculator="diffusion">
+        <div class="calculator-about">
+          <span class="calc-label">THERMAL MOTION</span>
+          <h3>Diffusion coefficient &amp; RMS displacement</h3>
+          <p>Uses the slip-corrected Stokes–Einstein relation. Root-mean-square displacements are reported for one and three dimensions.</p>
+          <div class="equation">D = k<sub>B</sub>TC<sub>c</sub>/(3πμd<sub>p</sub>) &nbsp;·&nbsp; x<sub>rms,1D</sub> = (2Dt)<sup>½</sup></div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Particle diameter <span class="input-with-unit"><input name="diameter" type="number" value="100" min="0" step="any" required><select name="diameterUnit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+            <label>Temperature <span class="input-with-unit"><input name="temperature" type="number" value="20" step="any" required><select name="temperatureUnit"><option value="C">°C</option><option value="K">K</option></select></span></label>
+            <label>Air viscosity, μ <span class="input-with-unit"><input name="viscosity" type="number" value="1.81e-5" min="0" step="any" required><select name="viscosityUnit"><option value="Pas">Pa·s</option><option value="uPas">µPa·s</option></select></span></label>
+            <label>Mean free path, λ <span class="input-with-unit"><input name="lambda" type="number" value="66" min="0" step="any" required><select name="lambdaUnit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+            <label>Diffusion time <span class="input-with-unit"><input name="time" type="number" value="1" min="0" step="any" required><select name="timeUnit"><option value="s">s</option><option value="min">min</option><option value="h">h</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Brownian diffusion coefficient</span><strong>—</strong><small>Slip-corrected result in air.</small></div>
+        </form>
+      </article>
+    </section>
+
+    <section class="calc-category" id="size-mass">
+      <header class="calc-category-heading">
+        <div><span>04</span><h2>Particle size, mass &amp; distributions</h2></div>
+        <p>Relate physical diameter to aerodynamic behavior, spherical particle properties, and lognormal size statistics.</p>
+      </header>
+
+      <article class="calculator-card" id="aerodynamic" data-calculator="aerodynamic">
+        <div class="calculator-about">
+          <span class="calc-label">EQUIVALENT DIAMETER</span>
+          <h3>Aerodynamic diameter</h3>
+          <p>Solves the slip-corrected implicit relation for a particle with known physical diameter, density, and dynamic shape factor.</p>
+          <div class="equation">d<sub>a</sub> = d<sub>p</sub>[ρ<sub>p</sub>C<sub>c</sub>(d<sub>p</sub>) / (ρ<sub>0</sub>χC<sub>c</sub>(d<sub>a</sub>))]<sup>½</sup></div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Physical diameter, d<sub>p</sub> <span class="input-with-unit"><input name="diameter" type="number" value="1" min="0" step="any" required><select name="diameterUnit"><option value="um">µm</option><option value="nm">nm</option></select></span></label>
+            <label>Particle density <span class="input-with-unit"><input name="density" type="number" value="1500" min="0" step="any" required><select name="densityUnit"><option value="kgm3">kg/m³</option><option value="gcm3">g/cm³</option></select></span></label>
+            <label>Dynamic shape factor, χ <span class="input-with-unit single"><input name="shape" type="number" value="1" min="1" step="any" required></span></label>
+            <label>Mean free path, λ <span class="input-with-unit"><input name="lambda" type="number" value="66" min="0" step="any" required><select name="lambdaUnit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Aerodynamic diameter</span><strong>—</strong><small>Reference density ρ₀ = 1000 kg/m³.</small></div>
+        </form>
+      </article>
+
+      <article class="calculator-card" id="sphere" data-calculator="sphere">
+        <div class="calculator-about">
+          <span class="calc-label">SPHERICAL PARTICLE</span>
+          <h3>Particle mass, volume &amp; surface area</h3>
+          <p>Calculates single-particle properties and, when number concentration is supplied, aerosol mass and surface-area concentrations.</p>
+          <div class="equation">m<sub>p</sub> = ρ<sub>p</sub>πd<sub>p</sub><sup>3</sup>/6 &nbsp;·&nbsp; A<sub>p</sub> = πd<sub>p</sub><sup>2</sup></div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Particle diameter <span class="input-with-unit"><input name="diameter" type="number" value="1" min="0" step="any" required><select name="diameterUnit"><option value="um">µm</option><option value="nm">nm</option><option value="mm">mm</option></select></span></label>
+            <label>Particle density <span class="input-with-unit"><input name="density" type="number" value="1000" min="0" step="any" required><select name="densityUnit"><option value="kgm3">kg/m³</option><option value="gcm3">g/cm³</option></select></span></label>
+            <label>Number concentration <span class="input-with-unit"><input name="concentration" type="number" value="1000" min="0" step="any" required><select name="concentrationUnit"><option value="cm3">#/cm³</option><option value="m3">#/m³</option></select></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Single-particle mass</span><strong>—</strong><small>Assumes monodisperse spherical particles.</small></div>
+        </form>
+      </article>
+
+      <article class="calculator-card" id="lognormal" data-calculator="lognormal">
+        <div class="calculator-about">
+          <span class="calc-label">SIZE DISTRIBUTION</span>
+          <h3>Lognormal aerosol relationships</h3>
+          <p>Converts count median diameter and geometric standard deviation to common distribution statistics using Hatch–Choate relationships.</p>
+          <div class="equation">MMD = CMD · exp[3(ln σ<sub>g</sub>)<sup>2</sup>]</div>
+        </div>
+        <form class="calculator-form">
+          <div class="input-grid">
+            <label>Count median diameter, CMD <span class="input-with-unit"><input name="cmd" type="number" value="100" min="0" step="any" required><select name="diameterUnit"><option value="nm">nm</option><option value="um">µm</option></select></span></label>
+            <label>Geometric standard deviation, σ<sub>g</sub> <span class="input-with-unit single"><input name="gsd" type="number" value="1.8" min="1" step="any" required></span></label>
+          </div>
+          <button type="submit">Calculate</button>
+          <div class="calc-result" aria-live="polite"><span>Mass median diameter</span><strong>—</strong><small>Assumes spherical particles of size-independent density.</small></div>
+        </form>
+      </article>
+    </section>
+
+    <section class="calc-future" aria-labelledby="future-title">
+      <p class="calc-kicker">BUILT TO EXPAND</p>
+      <h2 id="future-title">Next calculation modules</h2>
+      <div>
+        <span>Coagulation</span><span>Condensation &amp; evaporation</span><span>Filtration</span><span>Respiratory deposition</span><span>Optical properties</span><span>Sampling losses</span>
+      </div>
+    </section>
+
+    <section class="calc-references">
+      <h2>Basis, limits &amp; references</h2>
+      <p>These calculators implement standard single-particle and lognormal-distribution relationships. Stokes settling and relaxation calculations assume spherical particles, creeping flow, and no particle–particle interaction. The aerodynamic-diameter relation uses a dynamic shape factor and unit-density reference particle. Always check whether the assumptions match the application.</p>
+      <ol>
+        <li><a href="https://www.wiley.com/en-us/Aerosol%2BTechnology%3A%2BProperties%2C%2BBehavior%2Band%2BMeasurement%2Bof%2BAirborne%2BParticles%2B3rd%2BEdition-p-9781119494041" target="_blank" rel="noopener">Hinds, W. C. and Zhu, Y. <em>Aerosol Technology: Properties, Behavior, and Measurement of Airborne Particles</em>, 3rd ed.</a></li>
+        <li><a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100M2WM.TXT" target="_blank" rel="noopener">U.S. EPA, <em>Air Quality Criteria for Particulate Matter</em></a>, slip correction and aerodynamic diameter formulations.</li>
+        <li><a href="https://wmo-gaw-sag-aerosol.org/files/FINAL_GAW_227.pdf" target="_blank" rel="noopener">World Meteorological Organization, GAW Report No. 227</a>, particle relaxation time and Stokes number.</li>
+      </ol>
+    </section>
+  </div>
+</div>
+
+<script src="/assets/js/aerosol-calculator.js"></script>
+<link rel="stylesheet" href="/assets/css/aerosol-calculator.css">
