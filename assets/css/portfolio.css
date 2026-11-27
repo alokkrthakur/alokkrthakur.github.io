@@ -15,3 +15,6 @@
 .page-content .publication-image img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;margin:0;}
 .page-content .publication-image:hover{border-color:#41645b;box-shadow:0 4px 16px #112a3712;}
 @media(max-width:700px){.page-content .publication-illustrated{grid-template-columns:minmax(0,1fr);gap:14px;padding:26px 0;}.page-content .publication-image{grid-column:1;grid-row:3;width:100%;max-width:none;}.page-content .publication-image img{max-height:none;}}
+
+/* Compact privacy-conscious country visitor counter */
+.visitor-counter{display:flex;align-items:center;gap:10px;margin-left:auto}.visitor-counter-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--muted)}.visitor-counter>a:first-of-type{display:block;line-height:0}.visitor-counter img{display:block;width:186px;height:59px;max-width:100%;border-radius:2px}.visitor-privacy{color:var(--muted);font-size:10px;text-decoration:underline;text-underline-offset:3px}@media(max-width:700px){.visitor-counter{flex-basis:100%;margin-left:0;flex-wrap:wrap}.visitor-counter-label{flex-basis:100%}}
