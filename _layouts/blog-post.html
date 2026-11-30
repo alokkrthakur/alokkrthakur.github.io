@@ -1,0 +1,8 @@
+---
+layout: academic
+---
+<p class="blog-post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.tags and page.tags.size > 0 %}<span aria-hidden="true">·</span><span>{{ page.tags | join: " · " }}</span>{% endif %}</p>
+<article class="blog-post-body">
+{{ content }}
+</article>
+<p class="blog-back"><a href="/blog/">← All blog posts</a></p>

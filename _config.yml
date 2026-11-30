@@ -126,6 +126,8 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - BLOGGING_GUIDE.md
+  - MEDIA_GUIDE.md
   - tmp
   - vendor
 keep_files:
@@ -163,6 +165,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  blog:
+    output: true
+    permalink: /blog/:name/
 
 defaults:
   - scope:
@@ -212,6 +217,12 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  - scope:
+      path: ""
+      type: blog
+    values:
+      layout: blog-post
+      author_profile: false
 
 sass:
   sass_dir: _sass

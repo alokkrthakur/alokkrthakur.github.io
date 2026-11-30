@@ -1,0 +1,58 @@
+---
+layout: academic
+title: "Media"
+permalink: /media/
+page_class: media-page
+excerpt: "Press and media coverage of Alok Kumar Thakur's research on aerosol science, herbal-cigarette emissions, and indoor air quality."
+---
+<section class="content-lede media-lede">
+  <p class="eyebrow">PRESS &amp; PUBLIC ENGAGEMENT</p>
+  <h2>Research beyond<br>the journal page.</h2>
+  <p>Selected reporting and institutional coverage of research on aerosol emissions, exposure, and indoor air quality.</p>
+  <div class="media-summary"><span><strong>2</strong> research stories</span><span><strong>17</strong> media articles</span><span><strong>3</strong> languages</span></div>
+</section>
+
+<section class="media-story" aria-labelledby="herbal-heading">
+  <div class="media-story-heading">
+    <p class="small-label">2026 · HERBAL-CIGARETTE EMISSIONS</p>
+    <h2 id="herbal-heading">“Herbal” does not mean “harmless.”</h2>
+    <p>Coverage of a comparative study showing that herbal cigarettes can produce particle emissions and oxidative potential comparable to, or greater than, conventional tobacco cigarettes.</p>
+    <div class="media-primary-links">
+      <a href="https://doi.org/10.1016/j.jhazmat.2026.142424" target="_blank" rel="noopener">Read the paper ↗</a>
+      <a href="https://news.iitgn.ac.in/herbal-does-not-mean-harmless-a-new-study-finds-herbal-cigarettes-are-not-safer-than-tobacco/" target="_blank" rel="noopener">IITGN research story ↗</a>
+      <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266569&amp;lang=2&amp;reg=48" target="_blank" rel="noopener">Government press release ↗</a>
+    </div>
+  </div>
+  <div class="media-list">
+  {% assign herbal_items = site.data.media | where: "story", "herbal-cigarettes" | sort: "date" | reverse %}
+  {% for item in herbal_items %}
+    <a class="media-item" href="{{ item.url }}" target="_blank" rel="noopener">
+      <time datetime="{{ item.date }}">{{ item.date | date: "%b %-d, %Y" }}</time>
+      <div><p class="media-outlet">{{ item.outlet }} <span>{{ item.language }}</span></p><h3>{{ item.title }}</h3></div>
+      <span aria-hidden="true">↗</span>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+
+<section class="media-story" aria-labelledby="indoor-heading">
+  <div class="media-story-heading">
+    <p class="small-label">2024 · INDOOR AIR QUALITY</p>
+    <h2 id="indoor-heading">How particles move through a home.</h2>
+    <p>Reporting on measurements in a multizonal apartment, including cooking and incense emissions, transport between rooms, indoor–outdoor exchange, and mitigation with portable air cleaning.</p>
+    <div class="media-primary-links">
+      <a href="https://doi.org/10.1039/D4EA00080C" target="_blank" rel="noopener">Read the paper ↗</a>
+      <a href="https://news.iitgn.ac.in/iit-gandhinagar-study-reveals-insights-on-pollutants-exposure-and-mitigation/" target="_blank" rel="noopener">IITGN research story ↗</a>
+    </div>
+  </div>
+  <div class="media-list">
+  {% assign indoor_items = site.data.media | where: "story", "indoor-air" | sort: "date" | reverse %}
+  {% for item in indoor_items %}
+    <a class="media-item" href="{{ item.url }}" target="_blank" rel="noopener">
+      <time datetime="{{ item.date }}">{{ item.date | date: "%b %-d, %Y" }}</time>
+      <div><p class="media-outlet">{{ item.outlet }} <span>{{ item.language }}</span></p><h3>{{ item.title }}</h3></div>
+      <span aria-hidden="true">↗</span>
+    </a>
+  {% endfor %}
+  </div>
+</section>
